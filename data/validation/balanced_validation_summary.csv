@@ -1,0 +1,12 @@
+theme,n,direct_agreement_n,direct_agreement_pct,mappable_any_n,mappable_any_pct,generic_n,generic_pct,other_n,other_pct
+Vulnerabilities and exploits,50,0,0.0,0,0.0,50,100.0,0,0.0
+Malware and botnets,50,0,0.0,8,16.0,42,84.0,0,0.0
+AI security,50,1,2.0,2,4.0,48,96.0,0,0.0
+Nation state and APT,50,9,18.0,9,18.0,41,82.0,0,0.0
+Phishing and social engineering,50,0,0.0,1,2.0,49,98.0,0,0.0
+Cloud and identity,50,0,0.0,1,2.0,49,98.0,0,0.0
+Data breach or leak,50,0,0.0,2,4.0,48,96.0,0,0.0
+Ransomware,50,0,0.0,0,0.0,50,100.0,0,0.0
+Critical infrastructure,50,0,0.0,7,14.000000000000002,43,86.0,0,0.0
+Supply chain compromise,50,0,0.0,2,4.0,47,94.0,1,2.0
+Cryptocurrency and Web3,50,0,0.0,0,0.0,50,100.0,0,0.0
